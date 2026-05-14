@@ -1,1 +1,7 @@
-<Solution />
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="BackendProjektu/BackendProjektu.vcxproj" Id="daf8c5d1-96e3-4ee0-a275-839514f5ba03" />
+</Solution>
